@@ -1,187 +1,156 @@
-# Rafael Costa Biasi - Analista Programador Java Sênior
+# Rafael Costa Biasi | Analista Programador Java Sênior
 
 :email: rafael.biasi+resume@gmail.com  
-:link: [LinkedIn - https://www.linkedin.com/in/rafael-biasi/](https://www.linkedin.com/in/rafael-biasi/)  
-:octocat: [GitHub - https://github.com/rafaelbiasi](https://github.com/rafaelbiasi)
+:link: LinkedIn: [https://www.linkedin.com/in/rafael-biasi/](https://www.linkedin.com/in/rafael-biasi/)  
+:octocat: GitHub: [https://github.com/rafaelbiasi](https://github.com/rafaelbiasi)
 
 ---
 
 ## :pushpin: Resumo Profissional
 
-Analista Programador Java Sênior com mais de 16 anos de experiência em desenvolvimento backend e tecnologias Java. Possuo comprovada capacidade em liderar projetos complexos, utilizando metodologias ágeis e aprimorando processos através de soluções inovadoras. Proficiente em uma ampla gama de tecnologias e frameworks, com foco em eficiência, escalabilidade e segurança.
+Analista Programador Java Sênior com experiência em desenvolvimento Java desde 2006, com foco em backend. Atuação em arquitetura e desenvolvimento de microserviços, integrações e aplicações web e desktop. Experiência com suporte técnico a equipes, processos de deploy e metodologias ágeis.
 
 ---
 
 ## :dart: Objetivo
 
-Contribuir com habilidades avançadas de programação Java e experiência em arquitetura de software em um papel desafiador de Analista Programador Backend Java.
+Atuar como Analista Programador Backend Java, contribuindo com desenvolvimento de software e arquitetura de soluções.
 
 ---
+
 ## :books: Formação Acadêmica e Certificações
 
-**Formação Acadêmica**
+**Formação acadêmica**
 
-- Tecnólogo em Comunicação Digital Web Design, Universidade Paulista (UNIP) - 2004
+- Tecnólogo em Comunicação Digital Web Design, Universidade Paulista (UNIP) — 2004
 
-**Cursos e Certificações**
+**Cursos e certificações**
 
-- Academia do Java, Globalcode - 2006
-- Sun Certified Java Programmer (SCJP/OCJP) 5.0 - 2008
-- Academia do Arquiteto, Globalcode - 2012
+- Academia do Java, Globalcode — 2006
+- Sun Certified Java Programmer (SCJP) 5.0 — 2008
+- Academia do Arquiteto, Globalcode — 2012
 
 ---
 
 ## :computer: Experiência Profissional
 
-### <img src="icons/Nava.ico" width="24"> Analista Desenvolvedor Java | Nava | Jun/2024 - Atual
+### <img src="icons/Nava.ico" width="24"> Analista Desenvolvedor Java | Nava | Jun/2024 – Atual
 
-A **Nava** é uma empresa de tecnologia com mais de 28 anos de atuação e foco no segmento B2B, fornecendo serviços e soluções para Negócios e Tecnologia, como Plataforma de AIOps & Observability Strategy, Digital Strategy & Agile Development, Payments, Intelligent Outsourcing, Cloud & Infrastructure Solutions, Advanced Analytics & Automation e Cybersecurity.
+**Projetos**
 
-#### Principais Projetos
+- **Banco BV:** modernização de sistemas legados de finanças em Struts para Spring Boot e Angular, com apoio de inteligência artificial. Atuação praticamente individual no projeto.
+- **Banco BV:** participação pontual em um sistema de inteligência artificial para responder a perguntas sobre o negócio com base em dados.
+- **Nava — Plataforma Flex/Alma:** atuação principalmente na manutenção da plataforma de monitoramento de infraestrutura de TI, incluindo servidores, redes, cloud e aplicações. Participação também na implementação de funcionalidades, como a integração com o GLPI, que substituiu a integração anterior com o Jira. Plataforma da própria Nava que atende múltiplos clientes.
+- **Vtal S.A.:** atuação na arquitetura e no desenvolvimento de microserviços para um sistema de abertura de tickets.
 
-- **Vtal S.A.**: Arquitetura e desenvolvimento de microserviços para abertura de ticket de reparo e preventivas.
+**Arquitetura no projeto de modernização do Banco BV**
 
-#### Atividades e Realizações
+- Microserviços atômicos responsáveis pelo acesso à base de dados e por parte das regras de negócio.
+- BFF responsável pela integração dos serviços atômicos e por outras regras de negócio relacionadas à integração.
+- Front-end desenvolvido em Angular.
 
-- **Liderança Técnica Parcial**: Fornecimento de suporte técnico abrangente em tecnologias front-end e back-end, facilitando a resolução de desafios complexos.
+**Outras atividades**
 
-#### Tecnologias Utilizadas
+- Suporte técnico em tecnologias front-end e back-end para resolução de problemas.
 
-- Java 11, Spring Boot, Swagger, MySQL, REST, JUnit, Mockito, Maven, IntelliJ IDEA, Git
-
-#### Metodologias
-
-- Metodologia Ágil Scrum
-
----
-
-## 👨‍💻 Projetos Pessoais e Desenvolvimento Contínuo | Jan/2023 - Jun/2024
-
-Durante este período, foquei no autodesenvolvimento e na exploração de novas tecnologias que complementam minha experiência profissional.
-
-#### Atividades
-
-- **Estudo Independente**: Atualização constante em novas tecnologias, frameworks e melhores práticas em desenvolvimento de software.
-- **Exploração de Ferramentas de IA e IoT**: Experimentação com ChatGPT, Copilot e aprofundamento em IoT, integrando hardware e software.
-- **Desenvolvimento de Habilidades Técnicas Complementares**: Aprimoramento em Eletrônica Básica, Impressão 3D e Gravação/Corte a Laser.
-
-Este período foi essencial para refinar minhas habilidades técnicas, explorar novas áreas de interesse e contribuir com a comunidade de desenvolvimento.
+**Tecnologias:** Java 11 e 21, Spring Boot, Angular, microserviços, Swagger, MySQL, REST, JUnit, Mockito, Maven, IntelliJ IDEA e Git.  
+**Metodologia:** Scrum.
 
 ---
 
-### <img src="icons/Keyrus.png" width="24"> Analista Desenvolvedor Java Sênior | Keyrus Brasil | Mar/2018 - Jan/2023
+### 👨‍💻 Projetos Pessoais e Desenvolvimento Contínuo | Jan/2023 – Jun/2024
 
-A **Keyrus** é uma multinacional francesa especializada em Management Consulting, Business Intelligence, Big Data, Web Performance, eCommerce, Omni Channel e soluções ERP-CRM.
-
-#### Principais Projetos
-
-- **Amway**: Migração de versão do sistema de pagamento da Braspag e implementação da autenticação 3DS 2.0. Projeto de migração da versão do Hybris.
-- **Alkosto**: Implementação de multi-sites no site Alkomprar e configuração de três novos sites: Ktronix, Kalley e Alkosto.
-- **Carrefour**: Projeto de mudança de Centro de Distribuição (CD) e implementação de multi-CD. Manutenção da API do aplicativo mobile e implementação de testes utilizando Node.js e Mocha.
-
-#### Atividades e Realizações
-
-- **Liderança Técnica Parcial**: Facilitador técnico, auxiliando tanto o time de front-end quanto o de back-end, promovendo a integração eficaz entre estas duas áreas críticas do desenvolvimento. Minha atuação se concentrou em orientar a equipe na resolução de problemas técnicos complexos e na implementação de soluções inovadoras, sem envolvimento direto na gestão organizacional do time.
-- **Otimização de Processos**: Implementação de automatizações para aumentar a produtividade, incluindo ferramentas para conexão VPN e utilitários que otimizaram rotinas diárias.
-- **Gestão de Código e Deploy**: Responsável pelo merge e deploy de tarefas em ambientes de teste e produção, assegurando qualidade e estabilidade nas entregas.
-- **Participação em GMUDs**: Liderei e contribuí ativamente em Grupos de Mudanças em Ambientes de Produção (GMUDs), planejando e executando deploys com êxito, assegurando a conformidade e a eficácia das atualizações de sistema em ambiente produtivo.
-
-#### Tecnologias Utilizadas
-
-- SAP Commerce/Hybris, Java 17, Spring, MySQL, REST, JUnit, Mockito, PowerMock, Maven, Git, IntelliJ IDEA, JavaScript, Node.js, Mocha
-
-#### Metodologias
-
-- Metodologia Ágil Scrum
+- Estudo independente de tecnologias, frameworks e práticas de desenvolvimento de software.
+- Experimentação com ChatGPT e Copilot e aprofundamento em IoT, com integração entre hardware e software.
 
 ---
 
-### <img src="icons/Flexvision.jpg" width="24"> Analista Desenvolvedor Java | Flexvision (atualmente Nava) | Dez/2016 - Mar/2018
+### <img src="icons/Keyrus.png" width="24"> Analista Desenvolvedor Java Sênior | Keyrus Brasil | Mar/2018 – Jan/2023
 
-A **Flexvision** é uma empresa de tecnologia com 18 anos de experiência, destacando-se pela qualidade das soluções desenvolvidas e eficiência na implementação de projetos de alta complexidade.
+**Projetos**
 
-#### Principais Projetos
+- **Amway:** migração de versão do sistema de pagamento da Braspag, implementação da autenticação 3DS 2.0 e atuação em projeto de migração de versão do Hybris.
+- **Alkosto:** implementação de multi-sites no site Alkomprar e configuração dos sites Ktronix, Kalley e Alkosto.
+- **Carrefour:** atuação em projeto de mudança de centro de distribuição e implementação de multi-CD; manutenção da API do aplicativo mobile e implementação de testes com Node.js e Mocha.
 
-- **Oi S.A.**: Arquitetura e desenvolvimento de um middleware utilizando Apache Camel para cadastro e edição de equipamentos de rede em quatro sistemas internos, com o Jira como fonte de dados.
-- **Sistemas de Monitoramento de Rede**: Desenvolvimento de API REST para cadastro e edição de equipamentos de rede.
+**Outras atividades**
 
-#### Atividades e Realizações
+- Desenvolvimento de scripts dinâmicos em Groovy na plataforma Hybris para manutenção, relatórios, módulo de promoções, tarefas agendadas e diagnóstico e suporte.
+- Suporte técnico às equipes de front-end e back-end, sem responsabilidade direta pela gestão organizacional do time.
+- Implementação de automatizações para conexão VPN e outras rotinas diárias.
+- Responsabilidade pelo merge e deploy de tarefas em ambientes de teste e produção.
 
-- **Liderança Técnica Parcial**: Fornecendo suporte técnico abrangente tanto em tecnologias front-end quanto back-end, facilitando a resolução de desafios complexos e promovendo uma abordagem colaborativa para a solução de problemas, sem envolvimento direto na gestão organizacional do time.
-
-#### Tecnologias Utilizadas
-
-- Java 8, Spring, JDBC, Jira API, Google Guava, Apache Camel, Hibernate Validator, Swagger, GlassFish, MySQL, REST, JUnit, Mockito, Maven, IntelliJ IDEA, Subversion
-
-#### Metodologias
-
-- Metodologia Ágil Scrum
+**Tecnologias:** SAP Commerce/Hybris, Java 17, Groovy, Spring, MySQL, REST, JUnit, Mockito, PowerMock, Maven, Git, IntelliJ IDEA, JavaScript, Node.js e Mocha.  
+**Metodologia:** Scrum.
 
 ---
 
-### <img src="icons/Spread.png" width="24"> Desenvolvedor de Sistemas | Spread Tecnologia (alocado na Petrobras) | Set/2012 - Mar/2016
+### <img src="icons/Flexvision.jpg" width="24"> Analista Desenvolvedor Java | Flexvision (atualmente Nava) | Dez/2016 – Mar/2018
 
-A **Spread Tecnologia** é uma das maiores provedoras e integradoras de soluções em TI do Brasil, atuando nas linhas de Sistemas, Serviços Gerenciados e Comunicação e Colaboração.
+**Projetos**
 
-#### Principais Projetos
+- **Oi S.A.:** atuação na arquitetura e no desenvolvimento de middleware com Apache Camel para cadastro e edição de equipamentos de rede em quatro sistemas internos, utilizando o Jira como fonte de dados.
+- **Sistemas de monitoramento de rede:** desenvolvimento de API REST para cadastro e edição de equipamentos de rede.
 
-- **Sistema de Logística**: Projeto de versionamento, mesclagem e resolução de conflitos de dados de cenários logísticos.
-- **Diagrama Visual Logístico**: Desenvolvimento de diagrama visual utilizando NetBeans Visual Library, com criação de componentes e roteamento customizados.
+**Outras atividades**
 
-#### Atividades e Realizações
+- Suporte técnico em tecnologias front-end e back-end, sem responsabilidade direta pela gestão organizacional do time.
 
-- Desenvolvimento e integração de sistemas e suporte em dois projetos integrados de logística, um web e outro desktop.
-
-#### Tecnologias Utilizadas
-
-- Java 8, Spring, Spring RCP, Spring MVC, Applet, EJB, JSF/RichFaces, Hibernate, NetBeans RCP, Swing, NetBeans Visual Library, WebLogic, Oracle Database, JUnit, Mockito, HTML5, JavaScript, jQuery, IntelliJ IDEA, Eclipse, NetBeans, Maven, ANT, Git, IBM RTC, Web Services, REST
-
-#### Metodologias
-
-- Metodologia Ágil Scrum
+**Tecnologias:** Java 8, Spring, JDBC, Jira API, Google Guava, Apache Camel, Hibernate Validator, Swagger, GlassFish, MySQL, REST, JUnit, Mockito, Maven, IntelliJ IDEA e Subversion.  
+**Metodologia:** Scrum.
 
 ---
 
-### <img src="icons/Freeddom.jpg" width="24"> Analista de Sistemas | Freeddom (antiga Paggo) | Ago/2008 - Ago/2012
+### <img src="icons/Spread.png" width="24"> Desenvolvedor de Sistemas | Spread Tecnologia (alocado na Petrobras) | Set/2012 – Mar/2016
 
-A **Freeddom** é pioneira em sistemas de crédito onde transações comerciais entre clientes e lojistas são realizadas através de aparelhos celulares.
+**Projetos**
 
-#### Principais Projetos
+- **Sistema de logística:** atuação em projeto de versionamento, mesclagem e resolução de conflitos de dados de cenários logísticos.
+- **Diagrama visual logístico:** desenvolvimento de diagrama com NetBeans Visual Library, incluindo componentes e roteamento customizados.
 
-- **Sistema de Atendimento ao Cliente**: Integração de URA com o sistema de atendimento.
-- **Sistema de Cartão de Crédito**: Participação na modularização e adequação de código.
+**Outras atividades**
 
-#### Atividades e Realizações
+- Desenvolvimento, integração e suporte em dois projetos integrados de logística: um web e outro desktop.
 
-- Desenvolvimento de novas funcionalidades no sistema de gestão de pagamentos mobile e manutenção do sistema existente.
+**Tecnologias:** Java 8, Spring, Spring RCP, Spring MVC, Applet, EJB, JSF/RichFaces, Hibernate, NetBeans RCP, Swing, NetBeans Visual Library, WebLogic, Oracle Database, JUnit, Mockito, HTML5, JavaScript, jQuery, IntelliJ IDEA, Eclipse, NetBeans, Maven, ANT, Git, IBM RTC, Web Services e REST.  
+**Metodologia:** Scrum.
 
-#### Tecnologias Utilizadas
+---
 
-- Java 6, Spring, Struts, Hibernate, Oracle Database, JUnit, Mockito, JSP, HTML5, JavaScript, jQuery, CSS, Eclipse, Maven, SVN, Tomcat, JBoss
+### <img src="icons/Freeddom.jpg" width="24"> Analista de Sistemas | Freeddom (antiga Paggo) | Ago/2008 – Ago/2012
 
-#### Metodologias
+**Projetos**
 
-- Metodologia Ágil Extreme Programming
+- **Sistema de atendimento ao cliente:** integração de URA com o sistema de atendimento.
+- **Sistema de cartão de crédito:** participação na modularização e adequação de código.
+
+**Outras atividades**
+
+- Desenvolvimento de funcionalidades e manutenção de sistema de gestão de pagamentos mobile.
+
+**Tecnologias:** Java 6, Spring, Struts, Hibernate, Oracle Database, JUnit, Mockito, JSP, HTML5, JavaScript, jQuery, CSS, Eclipse, Maven, SVN, Tomcat e JBoss.  
+**Metodologia:** Extreme Programming.
 
 ---
 
 ## :hammer_and_pick: Habilidades Técnicas
 
-- **Linguagens de Programação**: Java (versões 6 a 21), Kotlin, Groovy, Scala
-- **Frameworks e Tecnologias**: Spring (MVC, RCP), Hibernate, EJB, JSF/RichFaces, SAP Commerce/Hybris, Apache Camel
-- **Banco de Dados**: Oracle Database, MySQL
-- **Ferramentas de Teste**: JUnit, Mockito, PowerMock
-- **Controle de Versão e Build**: Maven, ANT, Git, SVN
-- **IDEs e Editores**: IntelliJ IDEA, Eclipse, NetBeans
-- **Desenvolvimento Web e Front-end**: HTML5, JavaScript, Node.js, jQuery, JSP, CSS, Mocha
-- **Servidores de Aplicação**: Tomcat, JBoss, WebLogic, GlassFish
-- **Ferramentas de Colaboração**: Jira, IBM RTC
-- **Metodologias Ágeis**: Scrum, Extreme Programming
+- **Linguagens:** Java (versões 6 a 21) e Groovy.
+- **Frameworks e tecnologias:** Spring Boot, Spring MVC, Spring RCP, Angular, Struts, Hibernate, EJB, JSF/RichFaces, SAP Commerce/Hybris e Apache Camel.
+- **Arquitetura e integração:** microserviços, BFF, REST e Web Services.
+- **Bancos de dados:** Oracle Database e MySQL.
+- **Testes:** JUnit, Mockito, PowerMock e Mocha.
+- **Controle de versão e build:** Git, SVN, Maven e ANT.
+- **IDEs:** IntelliJ IDEA, Eclipse e NetBeans.
+- **Web e front-end:** HTML5, JavaScript, Node.js, jQuery, JSP e CSS.
+- **Servidores de aplicação:** Tomcat, JBoss, WebLogic e GlassFish.
+- **Colaboração:** Jira e IBM RTC.
+- **Metodologias ágeis:** Scrum e Extreme Programming.
 
 ---
 
 ## :hammer_and_wrench: Conhecimentos Adicionais
 
-- **Ferramentas de Inteligência Artificial**: ChatGPT, Copilot
-- **Internet das Coisas (IoT)**: Arduino, Raspberry Pi
-- **Hobbies**: Eletrônica básica, Impressão 3D, Gravação/Corte a Laser
+- **Ferramentas de inteligência artificial:** ChatGPT e Copilot.
+- **Internet das Coisas (IoT):** Arduino e Raspberry Pi.
+- **Interesses técnicos:** eletrônica básica, impressão 3D e gravação e corte a laser.
