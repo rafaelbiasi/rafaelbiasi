@@ -8,7 +8,7 @@
 :envelope: **E-mail:** [rafael.biasi+resume@gmail.com](mailto:rafael.biasi+resume@gmail.com)  
 :link: [**LinkedIn**](https://www.linkedin.com/in/rafael-biasi/)  
 :octocat: [**GitHub**](https://github.com/rafaelbiasi)  
-:scroll: [Currículo completo](Curriculo.md)
+:scroll: [Currículo completo](Curriculum.md)
 
 ---
 
